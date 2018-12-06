@@ -4,9 +4,15 @@
 
 | column name | data type | details |
 |---|---|---|
-|   |   |   |
-|   |   |   |
-|   |   |   |
+|  title | string  | null: false  |
+|---|---|---|
+| artist_id  | integer  | null: false  |
+|---|---|---|
+|  created_at |  datetime | null:false  |
+|---|---|---|
+| updated_at | datetime | null:false |
+|---|---|---|
+| artist_id | index | |
 t.string "title", null: false
 t.integer "artist_id", null: false
 t.datetime "created_at", null: false
