@@ -15,63 +15,62 @@
 | name | string | null: false |
 | created_at | datetime | null: false |
 | updated_at | datetime | null: false |
+| index | index | |
+
 
 ## follows
 
 | column name | data type | details |
 |---|---|---|
 | user_id | integer | |
-| followable_id | integer | |
-t.string "followable_type"
-t.datetime "created_at", null: false
-t.datetime "updated_at", null: false
-t.index ["followable_type", "followable_id"], name: "index_follows_on_followable_type_and_followable_id"
-t.index ["user_id", "followable_id", "followable_type"], name: "index_follows_on_user_id_and_followable_id_and_followable_type", unique: true
-end
+| follow_id | integer | |
+| follow_type | string | |
+| created_at | datetime | null: false |
+| updated_at | datetime | null: false |
+| index_on_user_id_and_follow_id | index | 
 
-create_table "playlist_songs", force: :cascade do |t|
-t.integer "song_id", null: false
-t.integer "playlist_id", null: false
-t.datetime "created_at", null: false
-t.datetime "updated_at", null: false
-t.index ["playlist_id"], name: "index_playlist_songs_on_playlist_id"
-t.index ["song_id", "playlist_id"], name: "index_playlist_songs_on_song_id_and_playlist_id", unique: true
-end
+## playlist songs 
 
-create_table "playlists", force: :cascade do |t|
-t.string "name"
-t.datetime "created_at", null: false
-t.datetime "updated_at", null: false
-t.integer "user_id"
-end
+| column name | data type | details |
+|---|---|---|
+| song_id" | integer | null: false |
+| playlist_id | integer | null: false |
+| created_at | datetime | null: false |
+| updated_at | datetime | null: false |
+| index_on_playlist_id | index | |
+| index_on_song_id_and_playlist_id | index | unique: true |
 
-create_table "songs", force: :cascade do |t|
-t.string "name", null: false
-t.integer "album_id", null: false
-t.datetime "created_at", null: false
-t.datetime "updated_at", null: false
-t.index ["album_id"], name: "index_songs_on_album_id"
-end
+## playlists
 
-create_table "user_follows", force: :cascade do |t|
-t.integer "follower_id", null: false
-t.integer "followee_id", null: false
-t.datetime "created_at", null: false
-t.datetime "updated_at", null: false
-t.index ["followee_id"], name: "index_user_follows_on_followee_id"
-t.index ["follower_id", "followee_id"], name: "index_user_follows_on_follower_id_and_followee_id", unique: true
-end
+| name | string | |
+| created_at | datetime | null: false |
+| updated_at | datetime | null: false |
+| user_id | integer | |
+| index_on_user_id | integer | |
 
-create_table "users", force: :cascade do |t|
-t.string "username", null: false
-t.string "email", null: false
-t.string "session_token", null: false
-t.string "password_digest", null: false
-t.datetime "created_at", null: false
-t.datetime "updated_at", null: false
-t.index ["email"], name: "index_users_on_email", unique: true
-t.index ["session_token"], name: "index_users_on_session_token"
-t.index ["username"], name: "index_users_on_username", unique: true
-end
+## songs
 
-end
+| name | string | null: false |
+| album_id | integer | null: false |
+| created_at | datetime | null: false |
+| updated_at | datetime | null: false |
+| index_on_album_id | index |  |
+
+## user follows
+
+| follower_id | integer | null: false | 
+| followee_id | integer | null: false |
+| created_at | datetime | null: false |
+| updated_at | datetime | null: false |
+| index_on_followee_id | index |  |
+| index_on_follower_id_and_followee_id | index | unique: true |
+
+## users
+
+| username | string | null: false |
+| email | string | null: false |
+| session_token | string | null: false |
+| password_digest | string | null: false |
+| created_at | datetime | null: false |
+| updated_at | datetime | null: false |
+| index | index | unique: true |
