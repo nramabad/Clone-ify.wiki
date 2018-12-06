@@ -42,6 +42,8 @@
 
 ## playlists
 
+| column name | data type | details |
+|---|---|---|
 | name | string | |
 | created_at | datetime | null: false |
 | updated_at | datetime | null: false |
@@ -50,6 +52,8 @@
 
 ## songs
 
+| column name | data type | details |
+|---|---|---|
 | name | string | null: false |
 | album_id | integer | null: false |
 | created_at | datetime | null: false |
@@ -58,6 +62,8 @@
 
 ## user follows
 
+| column name | data type | details |
+|---|---|---|
 | follower_id | integer | null: false | 
 | followee_id | integer | null: false |
 | created_at | datetime | null: false |
@@ -67,6 +73,8 @@
 
 ## users
 
+| column name | data type | details |
+|---|---|---|
 | username | string | null: false |
 | email | string | null: false |
 | session_token | string | null: false |
