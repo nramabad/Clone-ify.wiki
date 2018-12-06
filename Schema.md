@@ -5,20 +5,10 @@
 | column name | data type | details |
 |---|---|---|
 |  title | string  | null: false  |
-|---|---|---|
 | artist_id  | integer  | null: false  |
-|---|---|---|
 |  created_at |  datetime | null:false  |
-|---|---|---|
 | updated_at | datetime | null:false |
-|---|---|---|
 | artist_id | index | |
-t.string "title", null: false
-t.integer "artist_id", null: false
-t.datetime "created_at", null: false
-t.datetime "updated_at", null: false
-t.index ["artist_id"], name: "index_albums_on_artist_id"
-end
 
 create_table "artists", force: :cascade do |t|
 t.string "name", null: false
