@@ -1,24 +1,27 @@
 ## albums
 
-  details
-
 | column name | data type | details |
 |---|---|---|
 |  title | string  | null: false  |
 | artist_id  | integer  | null: false  |
 |  created_at |  datetime | null:false  |
 | updated_at | datetime | null:false |
-| artist_id | index | |
+| index_on_artist_id | index | |
 
-create_table "artists", force: :cascade do |t|
-t.string "name", null: false
-t.datetime "created_at", null: false
-t.datetime "updated_at", null: false
-end
+## artists
 
-create_table "follows", force: :cascade do |t|
-t.integer "user_id"
-t.bigint "followable_id"
+| column name | data type | details |
+|---|---|---|
+| name | string | null: false |
+| created_at | datetime | null: false |
+| updated_at | datetime | null: false |
+
+## follows
+
+| column name | data type | details |
+|---|---|---|
+| user_id | integer | |
+| followable_id | integer | |
 t.string "followable_type"
 t.datetime "created_at", null: false
 t.datetime "updated_at", null: false
