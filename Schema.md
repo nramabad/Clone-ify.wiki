@@ -1,0 +1,78 @@
+## albums
+
+  details
+
+| column name | data type | details |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+t.string "title", null: false
+t.integer "artist_id", null: false
+t.datetime "created_at", null: false
+t.datetime "updated_at", null: false
+t.index ["artist_id"], name: "index_albums_on_artist_id"
+end
+
+create_table "artists", force: :cascade do |t|
+t.string "name", null: false
+t.datetime "created_at", null: false
+t.datetime "updated_at", null: false
+end
+
+create_table "follows", force: :cascade do |t|
+t.integer "user_id"
+t.bigint "followable_id"
+t.string "followable_type"
+t.datetime "created_at", null: false
+t.datetime "updated_at", null: false
+t.index ["followable_type", "followable_id"], name: "index_follows_on_followable_type_and_followable_id"
+t.index ["user_id", "followable_id", "followable_type"], name: "index_follows_on_user_id_and_followable_id_and_followable_type", unique: true
+end
+
+create_table "playlist_songs", force: :cascade do |t|
+t.integer "song_id", null: false
+t.integer "playlist_id", null: false
+t.datetime "created_at", null: false
+t.datetime "updated_at", null: false
+t.index ["playlist_id"], name: "index_playlist_songs_on_playlist_id"
+t.index ["song_id", "playlist_id"], name: "index_playlist_songs_on_song_id_and_playlist_id", unique: true
+end
+
+create_table "playlists", force: :cascade do |t|
+t.string "name"
+t.datetime "created_at", null: false
+t.datetime "updated_at", null: false
+t.integer "user_id"
+end
+
+create_table "songs", force: :cascade do |t|
+t.string "name", null: false
+t.integer "album_id", null: false
+t.datetime "created_at", null: false
+t.datetime "updated_at", null: false
+t.index ["album_id"], name: "index_songs_on_album_id"
+end
+
+create_table "user_follows", force: :cascade do |t|
+t.integer "follower_id", null: false
+t.integer "followee_id", null: false
+t.datetime "created_at", null: false
+t.datetime "updated_at", null: false
+t.index ["followee_id"], name: "index_user_follows_on_followee_id"
+t.index ["follower_id", "followee_id"], name: "index_user_follows_on_follower_id_and_followee_id", unique: true
+end
+
+create_table "users", force: :cascade do |t|
+t.string "username", null: false
+t.string "email", null: false
+t.string "session_token", null: false
+t.string "password_digest", null: false
+t.datetime "created_at", null: false
+t.datetime "updated_at", null: false
+t.index ["email"], name: "index_users_on_email", unique: true
+t.index ["session_token"], name: "index_users_on_session_token"
+t.index ["username"], name: "index_users_on_username", unique: true
+end
+
+end
