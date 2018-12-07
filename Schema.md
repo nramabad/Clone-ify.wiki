@@ -2,83 +2,112 @@
 
 | column name | data type | details |
 |---|---|---|
-|  title | string  | null: false  |
-| artist_id  | integer  | null: false  |
-|  created_at |  datetime | null:false  |
-| updated_at | datetime | null:false |
+| id | integer | not null, primary key |
+|  title | string  | not null  |
+| artist_id  | integer  | not null  |
+|  created_at |  datetime | not null  |
+| updated_at | datetime | not null |
 | index_on_artist_id | index | |
 
 ## artists
 
 | column name | data type | details |
 |---|---|---|
-| name | string | null: false |
-| created_at | datetime | null: false |
-| updated_at | datetime | null: false |
-| index | index | |
+| id | integer | not null, primary key |
+| index | index | not null, primary key |
+| name | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 
 ## follows
+`joins table`
 
 | column name | data type | details |
 |---|---|---|
+| id | integer | not null, primary key |
 | user_id | integer | |
 | follow_id | integer | |
 | follow_type | string | |
-| created_at | datetime | null: false |
-| updated_at | datetime | null: false |
-| index_on_user_id_and_follow_id | index | 
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* user_id references the users table
+* followable_id will reference either the playlists or artists tables
+* indexing on [:user_id, :followable_id], unique: true
+
 
 ## playlist songs 
+_joins table_
 
 | column name | data type | details |
 |---|---|---|
-| song_id" | integer | null: false |
-| playlist_id | integer | null: false |
-| created_at | datetime | null: false |
-| updated_at | datetime | null: false |
-| index_on_playlist_id | index | |
-| index_on_song_id_and_playlist_id | index | unique: true |
+| id | integer | not null, primary key |
+| song_id" | integer | not null |
+| playlist_id | integer | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
-## playlists
+* indexing on `playlist_id, unique: true`
+* indexing on `[:song_id, :playlist_id], unique: true`
+* `song_id` references the `songs` table
+* `playlist_id` references the `playlists` table
 
-| column name | data type | details |
-|---|---|---|
-| name | string | |
-| created_at | datetime | null: false |
-| updated_at | datetime | null: false |
-| user_id | integer | |
-| index_on_user_id | integer | |
-
-## songs
+## `playlists`
 
 | column name | data type | details |
 |---|---|---|
-| name | string | null: false |
-| album_id | integer | null: false |
-| created_at | datetime | null: false |
-| updated_at | datetime | null: false |
-| index_on_album_id | index |  |
+| id | integer | not null, primary key |
+| title | string | not null |
+| description| text | |
+| user_id | integer | not null, foreign key |
+|  created_at |  datetime | not null  |
+| updated_at | datetime | not null |
 
-## user follows
+* indexing on `user_id`
+* `user_id` references the `users` table
 
-| column name | data type | details |
-|---|---|---|
-| follower_id | integer | null: false | 
-| followee_id | integer | null: false |
-| created_at | datetime | null: false |
-| updated_at | datetime | null: false |
-| index_on_followee_id | index |  |
-| index_on_follower_id_and_followee_id | index | unique: true |
-
-## users
+## `songs`
 
 | column name | data type | details |
 |---|---|---|
-| username | string | null: false |
-| email | string | null: false |
-| session_token | string | null: false |
-| password_digest | string | null: false |
-| created_at | datetime | null: false |
-| updated_at | datetime | null: false |
-| index | index | unique: true |
+| id | integer | not null, primary key |
+| title | string | not null |
+| album_id | integer | not null, foreign key |
+|  created_at |  datetime | not null  |
+| updated_at | datetime | not null |
+
+* indexing on `artist_id`
+* indexing on `album_id`
+* `album_id` references the `albums` table
+
+## `user_follows`
+_joins table_
+
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| follower_id | integer | not null, foreign key | 
+| followee_id | integer | not null, foreign key |
+|  created_at |  datetime | not null  |
+| updated_at | datetime | not null |
+
+* indexing on `followee_id`
+* indexing on `[:follower_id, :followee_id], unique: true`
+* `follower_id` & `follower_id` reference the `users` table
+
+## `users`
+
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, primary key |
+| username | string | not null, unique |
+| email | string | not null, unique |
+| session_token | string | not null |
+| password_digest | string | not null |
+|  created_at |  datetime | not null  |
+| updated_at | datetime | not null |
+
+* indexing on `username, unique: true`
+* indexing on `email, unique: true`
+* indexing on `session_token`
