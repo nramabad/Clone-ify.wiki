@@ -1,41 +1,44 @@
-## albums
+## `albums`
 
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
 |  title | string  | not null  |
+| year | integer | not null |
+| genre | string | not null |
 | artist_id  | integer  | not null  |
 |  created_at |  datetime | not null  |
 | updated_at | datetime | not null |
-| index_on_artist_id | index | |
 
-## artists
+* `artist_id` references the `artists` table
+* indexing on `artist_id`
+
+## `artists`
 
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| index | index | not null, primary key |
 | name | string | not null |
+| bio | text |  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-
-## follows
-`joins table`
+## `follows`
+_polymorphic joins table_
 
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| user_id | integer | |
-| follow_id | integer | |
-| follow_type | string | |
+| user_id | integer | not null, foreign key |
+| follow_id | integer | not null, foreing key |
+| follow_type | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* user_id references the users table
+* `user_id` references the `users` table
+* indexing on `[:user_id, :follow_id], unique: true`
 * followable_id will reference either the playlists or artists tables
-* indexing on [:user_id, :followable_id], unique: true
-
+* polymorphic association for followed artists and playlists
 
 ## playlist songs 
 _joins table_
@@ -48,10 +51,10 @@ _joins table_
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* indexing on `playlist_id, unique: true`
-* indexing on `[:song_id, :playlist_id], unique: true`
 * `song_id` references the `songs` table
 * `playlist_id` references the `playlists` table
+* indexing on `playlist_id, unique: true`
+* indexing on `[:song_id, :playlist_id], unique: true`
 
 ## `playlists`
 
@@ -64,8 +67,8 @@ _joins table_
 |  created_at |  datetime | not null  |
 | updated_at | datetime | not null |
 
-* indexing on `user_id`
 * `user_id` references the `users` table
+* indexing on `user_id`
 
 ## `songs`
 
@@ -77,9 +80,9 @@ _joins table_
 |  created_at |  datetime | not null  |
 | updated_at | datetime | not null |
 
+* `album_id` references the `albums` table
 * indexing on `artist_id`
 * indexing on `album_id`
-* `album_id` references the `albums` table
 
 ## `user_follows`
 _joins table_
@@ -92,9 +95,9 @@ _joins table_
 |  created_at |  datetime | not null  |
 | updated_at | datetime | not null |
 
+* `follower_id` & `follower_id` reference the `users` table
 * indexing on `followee_id`
 * indexing on `[:follower_id, :followee_id], unique: true`
-* `follower_id` & `follower_id` reference the `users` table
 
 ## `users`
 
