@@ -46,7 +46,7 @@ _joins table_
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| song_id" | integer | not null |
+| song_id | integer | not null |
 | playlist_id | integer | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
