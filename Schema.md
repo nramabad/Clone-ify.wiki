@@ -40,7 +40,7 @@ _polymorphic joins table_
 * followable_id will reference either the playlists or artists tables
 * polymorphic association for followed artists and playlists
 
-## `playlist songs` 
+## `playlist_songs` 
 _joins table_
 
 | column name | data type | details |
