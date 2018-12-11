@@ -1,5 +1,6 @@
 # Clone-ify Design Docs!
 
+* [Live Demo](web.spotify.com)
 * [MVP List](https://github.com/nramabad/Clone-ify/wiki/MVP-List)
 * [Schema](https://github.com/nramabad/Clone-ify/wiki/Schema)
 * [Sample State Shape](https://github.com/nramabad/Clone-ify/wiki/Sample-State-Shape)
