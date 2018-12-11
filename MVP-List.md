@@ -2,7 +2,7 @@
 
 Clone-ify (tentative project title) allows users to streams music as a monthly subscription service from their browsers!
 
-## 1. User Auth 
+## 1. User Auth (2 days)
 _New Account Creation, Login & Demo Account_
 
 * Users can create an account, login, and logout
@@ -12,11 +12,9 @@ _New Account Creation, Login & Demo Account_
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## 2. Production README 
+## 2. Hosting on Heroku (0.5 days)
 
-## 3. Hosting on Heroku
-
-## 4. Song / Playlist CRUD
+## 3. Song / Playlist CRUD (2 days)
 _Display Browse & Library Pages & Playlist CRUD_
 
 * Users can play songs or add to their playlists
@@ -27,26 +25,28 @@ _Display Browse & Library Pages & Playlist CRUD_
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## 5. Search
+## 4. Search (1 day) 
 
 * Users can search for songs, albums, and playlists
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## 6. Continuous Play while Navigating Site 
+## 5. Continuous Play while Navigating Site (2 days)
 
 * Users can seamlessly stream music while navigating the site
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## 7. Follows 
+## 6. Follows (2 days)
 
 * Users can follow their friends (other users) and playlists
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+
+## 7. Production README (0.5 days)
 
 ## BONUS
 
