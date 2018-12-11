@@ -14,7 +14,7 @@
 `artists`
 
 `GET /api/artists` - returns all artists
-`GET /api/artists/:artistId` - returns specific artists information (name, albums through association)
+`GET /api/artists/:artist_id` - returns specific artists information (name, albums through association)
 
 `follows`
 
@@ -24,12 +24,12 @@
 `playlist_songs`
 
 `POST /api/playlist_songs` - add song to playlist (input song & playlist)
-`DELETE /api/playlist_songs/:entryId` - delete song from playlist
+`DELETE /api/playlist_songs/:entry_id` - delete song from playlist
 
 `playlists`
 
 `GET /api/playlists` - returns all playlists
-`GET /api/playlists/:playlistId` - returns a specific playlist's relevant information
+`GET /api/playlists/:playlist_id` - returns a specific playlist's relevant information
 `POST /api/playlists` - creates a new playlist
 `PATCH /api/playlists/:playlist_id` - updates an existing playlist
 `DELETE /api/playlists/:playlist_id` - deletes an existing playlist
@@ -42,12 +42,12 @@
 `songs`
 
 `GET /api/songs` - returns all songs in database
-`GET /api/songs/:songId` - returns information on specific song (name, album)
+`GET /api/songs/:song_id` - returns information on specific song (name, album)
 
 `user_follows`
 
 `POST /api/user_follows` - follow a user (followee_id, follower_id)
-`DELETE /api/user_follows/:followId` - unfollow a user (followee_id, follower_id)
+`DELETE /api/user_follows/:follow_id` - unfollow a user (followee_id, follower_id)
 
 `users`
 
