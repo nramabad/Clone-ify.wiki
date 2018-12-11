@@ -94,19 +94,19 @@
     },
     playlistSongs: {
       1: {
-        id: 1,
-        title: ‘Hey Ya!’,
-        albumId: 1,
+    	id: 1,
+        playlist_id: 2,
+        song_id: 3
       },
       2: {
-        id: 2,
-        title: ‘Paper Planes’,
-        albumId: 2
+    	id: 2,
+        playlist_id: 1,
+        song_id: 4
       },
       3: {
-        id: 3,
-        title: ‘3005’,
-        albumId: 3
+    	id: 3,
+        playlist_id: 2,
+        song_id: 2
       }
     },
     playlists: {
