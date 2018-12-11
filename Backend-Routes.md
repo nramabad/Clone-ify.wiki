@@ -9,7 +9,7 @@
 `albums`
 
 `GET /api/albums` - returns all albums
-`GET /api/albums/:albumId` - returns specific albums information (title, all songs through association)
+`GET /api/albums/:album_id` - returns specific albums information (title, all songs through association)
 
 `artists`
 
