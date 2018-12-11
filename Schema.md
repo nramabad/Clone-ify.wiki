@@ -54,7 +54,6 @@ _joins table_
 * `song_id` references the `songs` table
 * `playlist_id` references the `playlists` table
 * indexing on `playlist_id, unique: true`
-* indexing on `[:song_id, :playlist_id], unique: true`
 
 ## `playlists`
 
@@ -76,6 +75,7 @@ _joins table_
 |---|---|---|
 | id | integer | not null, primary key |
 | title | string | not null |
+| artist_id | integer | not null, foreign key|
 | album_id | integer | not null, foreign key |
 |  created_at |  datetime | not null  |
 | updated_at | datetime | not null |
