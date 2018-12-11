@@ -1,4 +1,4 @@
-# Clone-ify Design Docs!
+# Welcome to the Official Clone-ify Design Docs!
 
 [Live Demo](https://open.spotify.com/browse)
 
