@@ -92,6 +92,23 @@
         imgUrl: 'artist.jpg'
       }
     },
+    playlistSongs: {
+      1: {
+        id: 1,
+        title: ‘Hey Ya!’,
+        albumId: 1,
+      },
+      2: {
+        id: 2,
+        title: ‘Paper Planes’,
+        albumId: 2
+      },
+      3: {
+        id: 3,
+        title: ‘3005’,
+        albumId: 3
+      }
+    },
     playlists: {
       1: {
         id: 1,
@@ -140,6 +157,8 @@
     }
   },
   ui: {
+    currentSong: 2,
+    playerPaused: true/false,
     newPlaylistModalOpen: true/false,
     loading: true/false
   },
