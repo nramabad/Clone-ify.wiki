@@ -24,7 +24,7 @@
 `playlist_songs`
 
 `POST /api/playlist_songs` - add song to playlist (input song & playlist)
-`DELETE /api/playlist_songs/:entry_id` - delete song from playlist
+`DELETE /api/playlist_songs/:song_id` - delete song from playlist
 
 `playlists`
 
@@ -34,6 +34,10 @@
 `PATCH /api/playlists/:playlist_id` - updates an existing playlist
 `DELETE /api/playlists/:playlist_id` - deletes an existing playlist
 
+`search`
+
+`GET /api/search` - searches songs, playlists and albums
+
 `session`
 
 `POST /api/session` - logs in a user
@@ -42,7 +46,6 @@
 `songs`
 
 `GET /api/songs` - returns all songs in database
-`GET /api/songs/:song_id` - returns information on specific song (name, album)
 
 `user_follows`
 
