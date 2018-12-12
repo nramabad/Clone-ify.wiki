@@ -165,7 +165,7 @@
   session: {
     currentUserId: 3
   },
- errors: {
+  errors: {
     sessionErrors: ["Incorrect username or password"],
     userErrors: ["Username or e-mail address already taken”, "Password too short"],
     playlistErrors: ["Playlist name cannot be blank"]
