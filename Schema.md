@@ -30,7 +30,7 @@ _polymorphic joins table_
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, foreign key |
-| `follow_id` | integer | not null, foreing key |
+| `follow_id` | integer | not null, foreign key |
 | `follow_type` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
