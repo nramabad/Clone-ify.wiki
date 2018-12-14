@@ -1,6 +1,6 @@
 # Welcome to the Official Clone-ify Design Docs!
 
-[Live Demo](https://open.spotify.com/browse)
+[Live Demo](https://clone-ify.herokuapp.com/#/)
 
 * [MVP List](https://github.com/nramabad/Clone-ify/wiki/MVP-List)
 * [Schema](https://github.com/nramabad/Clone-ify/wiki/Schema)
