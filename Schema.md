@@ -75,7 +75,6 @@ _joins table_
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
-| `artist_id` | integer | not null, foreign key|
 | `album_id` | integer | not null, foreign key |
 |  `created_at` |  datetime | not null  |
 | `updated_at` | datetime | not null |
