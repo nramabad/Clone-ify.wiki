@@ -31,21 +31,25 @@
       1: {
         id: 1,
         title: ‘Hey Ya!’,
+        duration: 2:59
         albumId: 1,
       },
       2: {
         id: 2,
         title: ‘Paper Planes’,
+        duration: 179
         albumId: 2
       },
       3: {
         id: 3,
         title: ‘3005’,
+        duration: 179
         albumId: 3
       }
       4: {
         id: 4,
         title: ‘III. Telegraph Ave (“Oakland” by Lloyd)’,
+        duration: 179
         albumId: 3
       }
     },
