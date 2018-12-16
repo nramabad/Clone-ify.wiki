@@ -166,7 +166,6 @@
   ui: {
     currentSong: 2,
     playerPaused: true/false,
-    accountModalOpen: true/false,
     newPlaylistModalOpen: true/false,
     loading: true/false
   },
