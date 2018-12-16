@@ -10,21 +10,23 @@
       },
       2: {
         id: 2,
-        username: ‘adi’,
-        email: ‘adi@adi.com',
-        imgUrl: ‘adi.jpg'
-      },
-      3: {
-        id: 3,
         username: ‘christina’,
         email: ‘christina@christina.com',
         imgUrl: ‘christina.jpg'
-      }
-      4: {
+      },
+      3: {
         id: 3,
         username: ‘george’,
         email: ‘george@george.com',
         imgUrl: ‘george.jpg'
+      }
+      4: {
+        id: 3,
+        username: ‘adi’,
+        email: ‘adi@adi.com',
+        imgUrl: ‘adi.jpg'
+
+
       }
     },
     songs: {
