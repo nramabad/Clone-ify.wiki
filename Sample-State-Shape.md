@@ -167,6 +167,8 @@
     currentSong: 2,
     playerPaused: true/false,
     newPlaylistModalOpen: true/false,
+    addSongModalOpen: true/false,
+    deletePlaylistModalOpen: true/false,
     loading: true/false
   },
   session: {
