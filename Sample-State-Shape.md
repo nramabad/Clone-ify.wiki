@@ -25,8 +25,6 @@
         username: ‘adi’,
         email: ‘adi@adi.com',
         imgUrl: ‘adi.jpg'
-
-
       }
     },
     songs: {
