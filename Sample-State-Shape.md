@@ -83,16 +83,19 @@
       1: {
         id: 1,
         name: ‘Outkast’,
+        bio: '',
         imgUrl: 'artist.jpg'
       },
       2: {
         id: 2,
         name: ‘M.I.A.’,
+        bio: '',
         imgUrl: 'artist.jpg'
       }
       2: {
         id: 2,
         name: ‘Childish Gambino’,
+        bio: '',
         imgUrl: 'artist.jpg'
       }
     },
