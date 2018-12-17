@@ -37,7 +37,7 @@ _polymorphic joins table_
 
 * `user_id` references the `users` table
 * indexing on `[:user_id, :follow_id], unique: true`
-* followable_id will reference either the playlists or artists tables
+* `followable_id` will reference either the songs, playlists, artists or albums tables based on `follow_type`
 * polymorphic association for followed artists and playlists
 
 ## `playlist_songs` 
