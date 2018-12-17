@@ -166,6 +166,7 @@
   ui: {
     currentSong: 2,
     playerPaused: true/false,
+    authModalOpen: true/false,
     newPlaylistModalOpen: true/false,
     addSongToPlaylistModalOpen: true/false,
     deletePlaylistModalOpen: true/false,
