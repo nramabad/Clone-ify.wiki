@@ -53,7 +53,7 @@ _joins table_
 
 * `song_id` references the `songs` table
 * `playlist_id` references the `playlists` table
-* indexing on `playlist_id, unique: true`
+* indexing on `playlist_id`
 
 ## `playlists`
 
