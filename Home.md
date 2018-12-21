@@ -1,6 +1,6 @@
 # Welcome to the Official Clone-ify Design Docs!
 
-[Live Demo](https://clone-ify.herokuapp.com/#/)
+[Live Demo](https://clone-ify.herokuapp.com/#/login)
 
 * [MVP List](https://github.com/nramabad/Clone-ify/wiki/MVP-List)
 * [Schema](https://github.com/nramabad/Clone-ify/wiki/Schema)
